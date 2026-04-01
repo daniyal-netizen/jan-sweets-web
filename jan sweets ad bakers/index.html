@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jan Sweets & Bakers | Premium Quality</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --maroon: #630e16;
+            --gold: #b8860b;
+            --white: #ffffff;
+            --off-white: #f9f9f9;
+            --dark: #1a1a1a;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+        body { background-color: var(--white); color: var(--dark); overflow-x: hidden; }
+
+        /* --- STABLE HEADER --- */
+        header {
+            background: var(--white);
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 4px solid var(--maroon);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .header-content h1 {
+            font-family: 'Cinzel', serif;
+            color: var(--maroon);
+            font-size: 2rem;
+            letter-spacing: 3px;
+            font-weight: 900;
+            margin-bottom: 5px;
+        }
+
+        .header-content p {
+            color: var(--gold);
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+        }
+
+        /* --- HERO --- */
+        .hero-banner {
+            padding: 50px 20px;
+            text-align: center;
+            background-color: var(--off-white);
+            border-bottom: 1px solid #eee;
+        }
+
+        .hero-banner h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            color: var(--maroon);
+            margin-bottom: 10px;
+        }
+
+        /* --- MENU SECTION --- */
+        .menu-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 15px;
+        }
+
+        .cat-head {
+            font-family: 'Cinzel', serif;
+            color: var(--maroon);
+            text-align: center;
+            font-size: 1.6rem;
+            margin: 40px 0 25px;
+            position: relative;
+        }
+
+        .cat-head::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 2px;
+            background: var(--gold);
+            margin: 10px auto;
+        }
+
+        /* 2-COLUMN GRID FIX */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Exact 2 columns */
+            gap: 15px;
+        }
+
+        .item-box {
+            padding: 15px;
+            background: var(--white);
+            border: 1px solid #ececec;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            transition: 0.3s;
+        }
+
+        .item-box:hover {
+            border-color: var(--gold);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .item-name {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--dark);
+            margin-bottom: 5px;
+        }
+
+        .item-price {
+            color: var(--maroon);
+            font-weight: 800;
+            font-size: 0.9rem;
+            font-family: 'Cinzel', serif;
+        }
+
+        /* --- STABLE FOOTER --- */
+        footer {
+            background: var(--off-white);
+            padding: 50px 20px;
+            text-align: center;
+            border-top: 5px solid var(--maroon);
+            margin-top: 60px;
+        }
+
+        .footer-logo {
+            font-family: 'Cinzel', serif;
+            color: var(--maroon);
+            font-size: 1.5rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+            display: block;
+            text-decoration: none;
+        }
+
+        .insta-handle {
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+        }
+
+        .footer-info {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #777;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 600px) {
+            .grid-2 { gap: 10px; }
+            .header-content h1 { font-size: 1.5rem; }
+            .item-name { font-size: 0.85rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <a href="#" style="text-decoration: none;">
+                <h1>JAN SWEETS</h1>
+                <p>Bakers & Confectioners</p>
+            </a>
+        </div>
+    </header>
+
+    <section class="hero-banner">
+        <h2>Traditional Taste</h2>
+        <p>Providing the finest quality sweets since years.</p>
+    </section>
+
+    <div class="menu-container">
+        
+        <h3 class="cat-head">Sweets (Mithai)</h3>
+        <div class="grid-2">
+            <div class="item-box">
+                <span class="item-name">Special Gulab Jamun</span>
+                <span class="item-price">Rs. 1300 / kg</span>
+            </div>
+            <div class="item-box">
+                <span class="item-name">Milk Barfi</span>
+                <span class="item-price">Rs. 1450 / kg</span>
+            </div>
+            <div class="item-box">
+                <span class="item-name">Doda Barfi</span>
+                <span class="item-price">Rs. 1500 / kg</span>
+            </div>
+            <div class="item-box">
+                <span class="item-name">Mixed Mithai</span>
+                <span class="item-price">Rs. 1250 / kg</span>
+            </div>
+            <div class="item-box">
+                <span class="item-name">Kaju Katli</span>
+                <span class="item-price">Rs. 1900 / kg</span>
+            </div>
+            <div class="item-box">
+                <span class="item-name">Rasgulla</span>
+                <span class="item-price">Rs. 1150 / kg</span>
+            </div>
+        </div>
+
+        <h3 class="cat-head">Bakery Items</h3>
+        <div class="grid-2">
+            <div class="item-box">
+                <span class="item-name">Chocolate Cake</span>
+                <span class="item-price">Rs. 1600</span>
+            </div>
+            <div class="item-box">
+                <span class="item-name">Fresh Cream Cake</span>
+                <span class="item-price">Rs. 1400</span>
+            </div>
+            <div class="item-box">
+                <span class="item-name">Butter Biscuits</span>
+                <span class="item-price">Rs. 950 / kg</span>
+            </div>
+            <div class="item-box">
+                <span class="item-name">Bakarkhani</span>
+                <span class="item-price">Rs. 450</span>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <a href="#" class="footer-logo">JAN SWEETS</a>
+        <p style="margin-bottom: 5px; font-size: 10px; letter-spacing: 3px; font-weight: 700;">CONNECT WITH US</p>
+        <a href="https://instagram.com/chabdullahsahb" target="_blank" class="insta-handle">@chabdullahsahb</a>
+        
+        <div class="footer-info">
+            <p>&copy; 2026 JAN SWEETS & BAKERS. ALL RIGHTS RESERVED.</p>
+            <p>DESIGNED BY <a href="https://webwithdani.dev" style="color:var(--maroon); text-decoration:none; font-weight:700;">WEBWITHDANI</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
